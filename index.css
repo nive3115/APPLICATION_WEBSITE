@@ -1,0 +1,34 @@
+.main{
+    background-image:url(kit2.jpeg);
+    background-size:100% 100% ;
+    background-repeat:no-repeat;
+    height: 450px;
+    margin-left: -10px;
+    margin-right:-10px;
+    margin-top: -25px;
+    
+}
+.a{
+    padding: 100px; 
+    -webkit-text-fill-color: rgba(255, 0, 0, 0.603);  
+    
+    
+}
+.b{
+    text-decoration: underline red;
+    text-decoration-style:double;
+    
+    
+}
+.c{
+    text-decoration: underline red;
+     text-decoration-style:double;
+}
+.d{
+    text-decoration: underline red;
+     text-decoration-style:double;
+}
+
+ body{
+    background-color:aquamarine;
+ }
